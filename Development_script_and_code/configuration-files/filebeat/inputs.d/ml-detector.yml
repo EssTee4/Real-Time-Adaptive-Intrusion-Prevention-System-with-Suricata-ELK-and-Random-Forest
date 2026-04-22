@@ -1,0 +1,10 @@
+- type: log
+  enabled: true
+  paths:
+    - /home/esstee/Desktop/project/logs/live_supervised_actions.jsonl
+  json.keys_under_root: true
+  json.add_error_key: true
+  fields:
+    log_source: ml_detector
+    event_module: suricata_ml
+  fields_under_root: true

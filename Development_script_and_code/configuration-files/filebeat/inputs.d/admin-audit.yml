@@ -1,0 +1,10 @@
+- type: log
+  enabled: true
+  paths:
+    - /home/esstee/Desktop/project/admin_control/state/audit_log.jsonl
+  json.keys_under_root: true
+  json.add_error_key: true
+  fields:
+    log_source: admin_audit
+    event_module: suricata_admin
+  fields_under_root: true
